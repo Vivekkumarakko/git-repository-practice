@@ -1,0 +1,6 @@
+Git practice notes
+
+git init: create a local repository
+git add: stage selected changes
+git commit: record a snapshot
+git push: send commits to a remote repository
